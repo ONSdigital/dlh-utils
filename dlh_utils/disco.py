@@ -578,7 +578,10 @@ def postcode_level(df, column, postcode_level):
 
 ###############################################################################
 
-def identifying_strings(df, required_identifiers):
+def identifying_strings(df, 
+                        required_identifiers,
+                        regex_data=regex_data,
+                        regex_cols=regex_cols):
     """
     You can choose which regex expressions you want to search for in the 
     regex database from the data folder.
@@ -598,6 +601,8 @@ def identifying_strings(df, required_identifiers):
     required_identifiers: regex expressions you want to search for
       input the regex expressions that you want to search for as a 
       list of strings
+    regex_data: list containing all the regex data you want to use relating to a variable
+    regex_cols: list naming the column names for regex_data
   
     
     Returns
