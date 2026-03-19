@@ -104,9 +104,9 @@ def date_year_quarter(df, date_column):
 
     prerequisites
     -------------
-    Please insure that the date_column is fully numeric and the
+    Please ensure that the date_column is fully numeric and the
     order is year then month then day e.g yyyyMMdd, yyyy-MM-dd etc...
-    Please insure that the month is represented as two numbers
+    Please ensure that the month is represented as two numbers
     i.e Janurary would be represented at 01 instead of 1
 
       Parameters
